@@ -1,0 +1,43 @@
+PROPOSED GOOGLE PLAY STORE LISTING (review before submission)
+
+App name: VERDAXIS GLOBAL
+Developer display name: VERDAXIS GLOBAL (proposed; confirm account name and trademark clearance)
+Application ID: com.alarabgreenai.sustainability (proposed; confirm before first upload)
+Category: Business or Productivity — select the closest actual category in Play Console.
+Initial release: 1.0.0 (version code 1)
+App language: Arabic and English
+Suggested distribution: Free initial release, Jordan and other countries after required review.
+
+Short description (English):
+Green building and zero waste assessment, reports and practical guidance.
+
+Full description (English):
+VERDAXIS GLOBAL is an independent bilingual sustainability assessment tool for engineers, property managers, hotels, industrial facilities and project teams. Compare energy, water and material-impact baselines with proposed performance; calculate the percentage of eligible waste diverted from disposal; review screening benchmarks and obtain input-based recommendations. Export your assessment as a CSV file or print a report.
+
+Developed by Eng. Amjad Alarab, IFC EDGE Expert and GBCI TRUE Advisor – Zero Waste, drawing on electrical engineering, energy management, and infrastructure experience.
+
+The first release operates locally and uses rule-based recommendations. It is not a live generative AI service, an official EDGE or TRUE application, an accredited auditor, or a certification provider. Results are preliminary and must be validated using official standards and qualified professional review. IFC and GBCI do not sponsor or endorse this application.
+
+Arabic short description:
+تقييم كفاءة المباني وإدارة النفايات وإصدار تقارير الاستدامة.
+
+Arabic full description:
+منصة مستقلة ثنائية اللغة لتقييم الاستدامة وكفاءة الطاقة والمياه والمواد وحساب مؤشرات تحويل النفايات. يدعم التطبيق إعداد تقارير التقييم الأولي وتصدير البيانات، مع توصيات مبنية على قواعد وبيانات مدخلة. طُوّر بالاستفادة من خبرة المهندس أمجد العرب، IFC EDGE Expert وGBCI TRUE Advisor – Zero Waste.
+
+هذه النسخة تعمل محلياً دون محرك ذكاء اصطناعي مباشر، وليست تطبيقاً رسمياً لأي جهة اعتماد ولا تمنح شهادات EDGE أو TRUE.
+
+Before submitting:
+- Confirm the registered developer name and application ID and verify trademarks.
+- Confirm support contact and publish a final privacy policy on a public HTTPS webpage (must work without logging in).
+- Review and complete Data safety declarations against the built version: this source has no app network permission or analytics, but user-initiated export and external browsing must be evaluated accurately.
+- Capture real screenshots from the built Android application, prepare the store feature graphic and upload the provided proposed 512px icon after checking it.
+- Complete the content rating, target audience, app access, and advertising declarations truthfully.
+- For new personal accounts, complete the required closed testing and production access application, as shown in Play Console.
+
+Developer website: https://verdaxis-global.rosyonyx34.chatgpt.site/
+Privacy Policy URL: https://verdaxis-global.rosyonyx34.chatgpt.site/app-privacy.html
+Support email (confirmed by developer): amjadadel734@gmail.com
+
+Source review: the manifest declares no Internet, location, contacts, camera or microphone permissions.
+Assessment data is processed in local WebView storage. CSV export and print use Android user-initiated document/print services. External references open in a separate browser. No ads, remote AI or analytics SDKs are implemented.
+Review the actual signed build and current Google Play declaration guidance before submitting Data safety. Do not claim that Google has approved the app.
