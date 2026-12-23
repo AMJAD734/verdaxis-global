@@ -2,12 +2,17 @@ name: Sign VERDAXIS GLOBAL release AAB
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/android-sign-release.yml'
 
 permissions:
   contents: read
 
 jobs:
   android-build:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Trigger one-time VERDAXIS GLOBAL AAB signing'
     name: Build and sign release AAB
     runs-on: ubuntu-latest
     timeout-minutes: 30
