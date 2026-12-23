@@ -2,16 +2,37 @@ name: Sign VERDAXIS GLOBAL release AAB
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/android-sign-release.yml'
 
 permissions:
   contents: read
 
 jobs:
   android-build:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Validate corrected VERDAXIS signing secrets and run once'
     name: Build and sign release AAB
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Validate signing secret availability
+        shell: bash
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          SP: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KP: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          missing=0
+          for pair in KS:ANDROID_KEYSTORE_BASE64 SP:ANDROID_KEYSTORE_PASSWORD KA:ANDROID_KEY_ALIAS KP:ANDROID_KEY_PASSWORD; do
+            var="${pair%%:*}"
+            name="${pair#*:}"
+            if [[ -z "${!var}" ]]; then echo "::error::Missing $name"; missing=1; else echo "Available: $name"; fi
+          done
+          exit "$missing"
       - name: Checkout source
         uses: actions/checkout@v6
       - name: Set up Java 17
